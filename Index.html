@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="Maryy Me" content="Marry me.css">
+<title>Will You Marry Me?</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    text-align: center;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+h1{
+    color: #ff4d6d;
+}
+
+button{
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+#yes{
+    background-color: #4CAF50;
+    color: white;
+}
+
+#no{
+    background-color: #ff4d4d;
+    color: white;
+    position: relative;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Will You Marry Me? 💍</h1>
+    <p>You make my world brighter every day.</p>
+
+    <button id="yes" onclick="yesClicked()">Yes ❤️</button>
+    <button id="no" onmouseover="moveButton()">No 😢</button>
+</div>
+
+<script>
+function yesClicked(){
+    alert("Yay! I love you so much! ❤️");
+}
+
+function moveButton(){
+    var button = document.getElementById("no");
+    var x = Math.random() * 300 - 150;
+    var y = Math.random() * 300 - 150;
+    button.style.transform = `translate(${x}px, ${y}px)`;
+}
+</script>
+
+</body>
+</html>
